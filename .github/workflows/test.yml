@@ -1,0 +1,16 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container: archlinux:base-devel
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: pacman -Syu --noconfirm --needed rust gtk4 alsa-lib
+      - name: Test
+        run: cargo test --locked

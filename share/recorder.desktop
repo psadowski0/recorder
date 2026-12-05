@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Recorder
+Comment=Record audio
+Comment[da]=Optag lyd
+Comment[pl]=Nagrywaj dźwięk
+Exec=recorder
+Icon=recorder
+Terminal=false
+Categories=AudioVideo;Audio;Recorder;
+Keywords=record;audio;microphone;wav;
+Keywords[da]=optag;lyd;mikrofon;wav;
+Keywords[pl]=nagraj;dźwięk;mikrofon;wav;
+StartupNotify=true

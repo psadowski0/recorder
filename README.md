@@ -10,16 +10,29 @@ live, and keeps working from the keyboard alone.
 
 ## Install
 
-You need Rust, GTK4 and ALSA (all part of a normal Omarchy install):
+One line, then press `Space`:
 
 ```sh
-make install          # binary, desktop entry and icon into ~/.local
+curl -fsSL https://raw.githubusercontent.com/psadowski0/recorder/main/install.sh | bash
+```
+
+The installer checks for Rust, GTK4 and ALSA, builds the app, and puts the
+binary, launcher entry and icon into `~/.local`. It keeps its checkout under
+`~/.local/share/recorder/src`.
+
+From source, if you prefer:
+
+```sh
+git clone https://github.com/psadowski0/recorder
+cd recorder
+make install
 ```
 
 Then launch **Recorder** from the app launcher (`Super + Space`), or run
 `recorder` from a terminal.
 
-To remove it again: `make uninstall`.
+To remove it: `make -C ~/.local/share/recorder/src uninstall` (or `make
+uninstall` inside the source checkout).
 
 ## Use
 

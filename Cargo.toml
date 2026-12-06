@@ -2,9 +2,14 @@
 name = "recorder"
 version = "0.1.0"
 edition = "2024"
+authors = ["Patryk <patryk@sadowski.blog>"]
 description = "A keyboard-first audio recorder for Omarchy"
 license = "MIT"
-repository = "https://github.com/patryk/recorder"
+repository = "https://github.com/psadowski0/recorder"
+homepage = "https://github.com/psadowski0/recorder"
+readme = "README.md"
+keywords = ["audio", "recorder", "gtk4", "omarchy"]
+categories = ["multimedia::audio"]
 
 [dependencies]
 gtk = { package = "gtk4", version = "0.11", features = ["v4_12"] }

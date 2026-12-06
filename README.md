@@ -1,5 +1,7 @@
 # Recorder
 
+[![test](https://github.com/psadowski0/recorder/actions/workflows/test.yml/badge.svg)](https://github.com/psadowski0/recorder/actions/workflows/test.yml)
+
 A keyboard-first audio recorder for Omarchy: one window, one job, in Rust and GTK4.
 
 ![Recorder](docs/screenshot.png)
